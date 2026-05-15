@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+
+    android:elevation="6dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginEnd="12dp"
+            android:gravity="center_horizontal">
+
+            <!-- Student Image -->
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgStudent"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:scaleType="centerCrop"
+                android:layout_marginBottom="6dp" />
+
+            <!-- Seat Number BELOW image -->
+            <TextView
+                android:id="@+id/tvSeatName"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:gravity="center"
+                android:text="1"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:background="@drawable/seat_box_bg"
+                android:fontFamily="@font/poppins_bold" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/txtName"
+                android:text="Student Name"
+                android:textColor="@color/blue"
+                android:textSize="18sp"
+                android:textStyle="bold"
+
+                android:fontFamily="@font/poppins_bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- Number + Email -->
+            <TextView
+                android:id="@+id/txtNumber"
+                android:text="Mobile: 9876543210"
+                android:textSize="14sp"
+                android:textColor="#444"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/txtEmail"
+                android:text="Email: example@gmail.com"
+                android:textSize="14sp"
+                android:textColor="#444"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"/>
+
+
+
+                <TextView
+                    android:id="@+id/txtAddress"
+                    android:text="Address: XYZ"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/txtAadhar"
+                    android:text="Aadhar: 1234"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+
+            <!-- Domain + Room Type -->
+
+                <TextView
+                    android:id="@+id/txtDomain"
+                    android:text="Domain: IT"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/txtRoomType"
+                    android:text="Room: AC"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_weight="1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+
+            <!-- Payment + Seat No -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="2dp">
+
+                <TextView
+                    android:id="@+id/txtPaymentMode"
+                    android:text="Payment: Online"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/txtSeatNo"
+                    android:text="Seat: 12"
+                    android:textSize="13sp"
+                    android:textColor="#555"
+                    android:layout_weight="1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Date -->
+            <TextView
+                android:id="@+id/txtDate"
+                android:text="Date: 07-12-2025"
+                android:textSize="13sp"
+                android:textColor="#777"
+                android:layout_marginTop="4dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+
+                android:layout_marginTop="8dp">
+
+                <Button
+                    android:id="@+id/btnCall"
+                    android:text="Call"
+                    android:textAllCaps="false"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/blue"
+                    android:textColor="@android:color/white"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <Button
+                    android:id="@+id/btnRemove"
+                    android:text="Remove"
+                    android:textAllCaps="false"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:backgroundTint="#FF3B30"
+                    android:textColor="@android:color/white"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

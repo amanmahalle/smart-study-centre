@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">LibManage Admin</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="privacy_policy"><![CDATA[
+Last updated: 28 November 2025
+
+Thank you for using **LibManage Admin**. This Privacy Policy explains how we collect, use, and protect information when you use our app and admin services.
+
+1. Information We Collect
+We may collect basic account details (name, email, mobile number, address), admin activity logs (books added, updated, issued), device data (device model, OS version), and other information required for library management.
+
+2. How We Use Your Information
+• To manage library data such as books, students, issue/return records
+• To verify admin login
+• To improve app performance and security
+• To provide support and communicate important updates
+• To ensure proper functioning of all features
+
+3. Data Sharing
+We do **not** sell or rent your data.
+We may share data only with:
+• Trusted service providers (like hosting/database servers)
+• Legal authorities if required
+• During security or misuse investigations
+
+4. Data Retention
+We keep data as long as your admin account is active or until it’s needed for library operations, record-keeping, or legal compliance.
+
+5. Your Rights
+You may request to update or remove your admin data by contacting the library authority or app support.
+You may also log out anytime to stop accessing the admin account.
+
+6. Children’s Privacy
+LibManage Admin is an administrative tool and is **not for children**.
+No data is knowingly collected from anyone under 13.
+
+7. Security
+We use secure login, encrypted connections, and controlled database access.
+However, no system is 100% secure — use the app responsibly.
+
+8. Third-Party Links
+LibManage Admin may connect to external servers or pages.
+We are not responsible for third-party privacy policies.
+
+9. Account Deletion
+You can request deletion by contacting library administration or app support.
+Some logs may remain for security or legal reasons.
+
+10. Policy Changes
+We may update this Privacy Policy at any time.
+Continued use of the app means you accept the updated policy.
+
+For any questions, contact us at:
+support@libmanageadmin.example
+]]></string>
+
+</resources>

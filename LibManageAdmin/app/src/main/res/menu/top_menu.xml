@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/TUpdate"
+        android:title="Update Data"
+
+        />
+    <item
+        android:id="@+id/TCall"
+        android:title="Emergency call"
+
+        />    <item
+        android:id="@+id/TMem"
+        android:title="Add Membership"
+
+        /> <item
+        android:id="@+id/Tbill"
+        android:title="Bills"
+
+        />
+    <item
+    android:id="@+id/TLock"
+    android:title="Lock"
+
+    /> <item
+    android:id="@+id/TAboutUs"
+    android:title="About Us"
+
+    /> <item
+    android:id="@+id/TReport"
+    android:title="Report Issue"
+
+    /><item
+    android:id="@+id/TReported"
+    android:title="Reported Issuess"
+
+    />
+
+</menu>
